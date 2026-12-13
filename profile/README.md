@@ -7,7 +7,7 @@ Our group develops lightweight computer vision, coastal Kiunguja Swahili NLP, de
 ## Lab Impact Snapshot (December 2026)
 
 - **Publications:** `15` peer-reviewed and accepted works (`3` SCI journals in *COMPAG*, *ESWA*, and *ETRI Journal*; `12` conference and workshop papers across CVPR V4A, ICLR Trustworthy AI, PMLR / Deep Learning Indaba, Data Science Africa, Oxford TAIS, AAAI EGSAI, AI4EAC, and ACM AfriCHI)
-- **Citations (`2026-12-12`):** `1,295` Google Scholar citations (`h-index 15`, `i10-index 17`)
+- **Citations (`2026-12-13`):** `1,300` Google Scholar citations (`h-index 15`, `i10-index 17`)
 - **Awards:** `2x` Deep Learning Indaba Best Poster Awards (`Kigali 2025`, `Lagos 2026`) and `AI4EAC 2026` Competitive Travel Grant
 
 ## Public Open-Source Repositories
